@@ -49971,5 +49971,12 @@
     "author": "AndyPandy1189",
     "description": "A Progressive Web App style media library inside Obsidian - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "andypandy1189/shelf-obsidian"
+  },
+  {
+    "id": "ideashell",
+    "name": "ideashell",
+    "author": "ideashell",
+    "description": "Send notes to ideashell (闪念贝壳): text, tags, folders and images. Sync again to update the same note instead of duplicating it.",
+    "repo": "RoundRedDot/obsidian-ideashell"
   }
 ]
